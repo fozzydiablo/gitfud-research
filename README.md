@@ -1,8 +1,4 @@
 # Surfs Up
-
-
-Surf's Up Script
-  
   
 Quiet on the set. And we're rolling.
 
